@@ -25,7 +25,7 @@ class DatabaseSeeder extends Seeder
             ['name' => 'Admin', 'email' => 'a@e.com', 'password' => 'a', 'role' => UserRole::ADMIN, 'status' => UserStatus::ACTIVE],
             ['name' => 'Mike', 'email' => 'mikehock@mail.com', 'password' => 'password123', 'role' => UserRole::USER, 'status' => UserStatus::ACTIVE],
             ['name' => 'John', 'email' => 'john.doe@example.com', 'password' => 'secure456', 'role' => UserRole::USER, 'status' => UserStatus::ACTIVE],
-            ['name' => 'Alice', 'email' => 'alice.smith@example.com', 'password' => 'test789', 'role' => UserRole::PENDING, 'status' => UserStatus::PENDING],
+            ['name' => 'Alice', 'email' => 'alice.smith@example.com', 'password' => 'test789', 'role' => UserRole::USER, 'status' => UserStatus::PENDING],
         ];
 
         foreach ($users as $u) {

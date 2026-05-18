@@ -13,7 +13,7 @@ return new class extends Migration
             $table->string('name');
             $table->string('email')->unique();
             $table->string('password');
-            $table->string('role', 16)->default('PENDING');
+            $table->string('role', 16)->default('USER');
             $table->string('status', 16)->default('PENDING');
             $table->rememberToken();
             $table->timestamps();

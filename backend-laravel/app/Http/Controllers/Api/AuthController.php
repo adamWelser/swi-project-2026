@@ -54,7 +54,7 @@ class AuthController extends Controller
         }
 
         return response()->json(
-            ['message' => 'User registered successfully. Waiting for admin approval.'],
+            ['message' => 'Registrace uživatele proběhla úspěšně. Čeká se na schválení administrátorem.'],
             Response::HTTP_CREATED
         );
     }

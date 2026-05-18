@@ -57,7 +57,7 @@ class AuthTest extends TestCase
             'name' => 'Alice',
             'email' => 'alice@example.com',
             'password' => 'secret',
-            'role' => UserRole::PENDING,
+            'role' => UserRole::USER,
             'status' => UserStatus::PENDING,
         ]);
 
@@ -78,7 +78,7 @@ class AuthTest extends TestCase
         ]);
 
         $response->assertCreated()
-            ->assertJsonPath('message', 'User registered successfully. Waiting for admin approval.');
+            ->assertJsonPath('message', 'Registrace uživatele proběhla úspěšně. Čeká se na schválení administrátorem.');
 
         $this->assertDatabaseHas('users', [
             'email' => 'new@example.com',

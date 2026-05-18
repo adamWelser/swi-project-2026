@@ -50,7 +50,7 @@ class AuthService
             'name' => $name,
             'email' => $email,
             'password' => $password,
-            'role' => UserRole::PENDING,
+            'role' => UserRole::USER,
             'status' => UserStatus::PENDING,
         ]);
     }
@@ -61,11 +61,6 @@ class AuthService
         $user = User::findOrFail($userId);
 
         $user->status = $status;
-
-        if ($status === UserStatus::ACTIVE) {
-            $user->role = UserRole::USER;
-        }
-
         $user->save();
 
         return $user;
